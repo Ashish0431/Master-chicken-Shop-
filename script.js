@@ -18,7 +18,7 @@ function updatePrice(id, name) {
 
 // Show/Hide Admin Panel with Password Lock
 function showAdmin() {
-    let pass = prompt("Manager Password enter karein (Hint: Shop ka establishing year):");
+    let pass = prompt("Manager Password enter karein ");
     
     // Yahan password "1999" set kiya gaya hai
     if (pass === "1999") {
