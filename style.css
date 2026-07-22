@@ -1,0 +1,28 @@
+:root { --primary: #d32f2f; --secondary: #222; --accent: #ff9800; --white: #fff; }
+
+@keyframes rgbSlowBlink {
+    0% { background-color: #f8d7da; }
+    50% { background-color: #d4edda; }
+    100% { background-color: #d1ecf1; }
+}
+
+body { font-family: 'Segoe UI', sans-serif; margin: 0; animation: rgbSlowBlink 20s infinite alternate; padding-bottom: 80px; }
+
+header { background: var(--primary); color: white; padding: 2rem 1rem; text-align: center; }
+.tagline { background: var(--secondary); color: var(--accent); text-align: center; padding: 12px; font-weight: bold; font-style: italic; font-size: 1.2rem; }
+
+nav { background: var(--secondary); display: flex; justify-content: center; position: sticky; top: 0; z-index: 1000; }
+nav a { color: white; padding: 15px 20px; text-decoration: none; font-weight: bold; }
+nav a:hover { background: var(--primary); }
+
+.container { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+.menu-item { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-top: 5px solid var(--primary); transition: transform 0.3s; }
+.menu-item img { width: 100%; height: 200px; object-fit: cover; }
+.details { padding: 15px; }
+.price { font-size: 1.3rem; font-weight: bold; color: var(--primary); }
+
+.btn-order { display: block; background: #25D366; color: white; text-align: center; padding: 12px; text-decoration: none; border-radius: 6px; margin-top: 10px; font-weight: bold; }
+.call-btn { position: fixed; bottom: 20px; right: 20px; background: var(--primary); color: white; padding: 15px 25px; border-radius: 50px; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.3); z-index: 2000; text-decoration: none; }
+.admin-panel { background: #eee; padding: 20px; margin-top: 30px; border-radius: 10px; display: none; }
