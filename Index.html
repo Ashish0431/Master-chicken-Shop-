@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASTER CHICKEN SHOP | Sewapuri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MASTER CHICKEN SHOP</h1>
+        <p>Serving Quality Since 1999</p>
+    </header>
+    <div class="tagline">"APAKA BHAROSA HI HAMARI PAHACHAN HAI"</div>
+    
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Location</a>
+        <a href="#" onclick="showAdmin()">Manager</a>
+    </nav>
+
+    <div class="container">
+        <div class="menu-grid" id="menu">
+            
+            <!-- Item 1: White Chicken -->
+            <div class="menu-item">
+                <img src="https://img.freepik.com/free-vector/group-chickens-cartoon-style_1308-90265.jpg" alt="White Chicken">
+                <div class="details">
+                    <h3>White Chicken <span class="price" id="p1">₹150</span></h3>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hello! Mujhe White Chicken order karna hai." class="btn-order">Order on WhatsApp</a>
+                </div>
+            </div>
+            
+            <!-- Item 2: Red Chicken -->
+            <div class="menu-item">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/038/265/229/small/ai-generated-group-of-chickens-standing-on-grass-covered-field-photo.jpeg" alt="Red Chicken">
+                <div class="details">
+                    <h3>Red Chicken <span class="price" id="p2">₹180</span></h3>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hello! Mujhe Red Chicken order karna hai." class="btn-order">Order on WhatsApp</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Manager Dashboard -->
+        <div id="admin" class="admin-panel">
+            <h2>Manager Price Editor</h2>
+            <button onclick="updatePrice('p1', 'White Chicken')">Update White Chicken Price</button>
+            <button onclick="updatePrice('p2', 'Red Chicken')">Update Red Chicken Price</button>
+        </div>
+    </div>
+
+    <a href="tel:+91XXXXXXXXXX" class="call-btn">📞 Call Now</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
