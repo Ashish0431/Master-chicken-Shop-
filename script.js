@@ -21,7 +21,7 @@ function showAdmin() {
     let pass = prompt("Manager Password enter karein ");
     
     // Yahan password "1999" set kiya gaya hai
-    if (pass === "1999") {
+    if (pass === "MASTER1999") {
         let panel = document.getElementById('admin');
         panel.style.display = (panel.style.display === 'block') ? 'none' : 'block';
     } else if (pass !== null) {
