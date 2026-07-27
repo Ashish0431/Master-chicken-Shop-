@@ -1,4 +1,13 @@
 // Load Saved Prices from browser memory
+// Load Saved Prices from browser memory
+window.onload = () => {
+    // Yahan aapko bas p3, p4, p5 add karna hai jitne bhi items aap banayein
+    ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'].forEach(id => {
+        let saved = localStorage.getItem(id);
+        if(saved) document.getElementById(id).innerText = '₹' + saved;
+    });
+};
+
 window.onload = () => {
     ['p1', 'p2'].forEach(id => {
         let saved = localStorage.getItem(id);
